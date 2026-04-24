@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — STRIVE</title>
+<meta name="description" content="Contact STRIVE to learn more about Children's Classes, Junior Youth Groups, Youth Program, Camps, and family activities in Chelsea, MA." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="assets/logo/strive-mark-color.png">
+</head>
+<body class="inverse">
+
+<div class="edge-chevrons left" aria-hidden="true"></div>
+<div class="edge-chevrons right" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="header-inner">
+    <a href="index.html" class="brand"><img src="assets/logo/strive-mark-color.png" alt="STRIVE — Building Vibrant Communities"></a>
+    <button class="hamburger" aria-label="Toggle menu" onclick="document.querySelector('nav.primary').classList.toggle('open')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="primary" aria-label="Primary">
+      <div class="item"><a href="index.html">Home</a></div>
+      <div class="item"><a href="about.html">About Us</a></div>
+      <div class="item has-menu">
+        <button type="button">Our Programs</button>
+        <div class="dropdown">
+          <a href="programs/childrens-classes.html">Children's Classes</a>
+          <a href="programs/junior-youth-groups.html">Junior Youth Groups</a>
+          <a href="programs/youth-program.html">Youth Program</a>
+          <a href="programs/family-programs.html">Family Programs</a>
+          <a href="camps.html">Camps</a>
+        </div>
+      </div>
+      <div class="item has-menu">
+        <button type="button">Summer 2026</button>
+        <div class="dropdown">
+          <a href="camps/youth-internship-2026.html">Youth Internship 2026</a>
+          <a href="camps/junior-youth-day-camp-2026.html">Junior Youth Day Camp 2026</a>
+        </div>
+      </div>
+      <div class="item"><a href="contact.html" class="active">Contact</a></div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="active">EN</button>
+        <button type="button">ES</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ============= HERO (same editorial split used on About + program pages) ============= -->
+<section class="hero-v2 hero-cream">
+  <div class="hero-v2-inner">
+    <div class="hero-v2-copy">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Contact</h1>
+      <p class="lede">To learn more about STRIVE and how to get involved, please leave your information below.</p>
+    </div>
+    <div class="hero-v2-visual">
+      <div class="hero-v2-photo has-img" style="background-image: url('assets/images/contact.jpg');" aria-hidden="true"></div>
+      <div class="hero-v2-photo-2 has-img" style="background-image: url('assets/images/family-hero.jpg');" aria-hidden="true"></div>
+      <svg class="hero-v2-star" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 2 L36 26 L60 32 L36 38 L32 62 L28 38 L4 32 L28 26 Z" fill="#F5A623"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============= FORM + INFO ============= -->
+<section class="work-section section-alt">
+  <div class="wrap">
+    <div class="outline-text">CONTACT</div>
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow">Visit or write</span>
+        <h2>We'd love to hear from you.</h2>
+        <p>Whether you'd like to find a children's class, a junior youth group, a study circle, or a family program near you — or simply learn more about our work — send us a note.</p>
+
+        <div style="margin-top:24px;">
+          <div class="contact-line"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--teal);"><path d="M12 22s-7-7.58-7-12a7 7 0 1 1 14 0c0 4.42-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Chelsea, MA</span></div>
+          <div class="contact-line"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--teal);"><path d="M4 4h16v16H4z"/><path d="M4 4l8 7 8-7"/></svg><span>info@striveyouth.us</span></div>
+          <div class="contact-line"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--teal);"><path d="M22 16.92V21a1 1 0 0 1-1.11 1A19 19 0 0 1 2 4.11 1 1 0 0 1 3 3h4.09a1 1 0 0 1 1 .75l1 4a1 1 0 0 1-.27 1L7 10.5a16 16 0 0 0 6.5 6.5l1.75-1.82a1 1 0 0 1 1-.27l4 1a1 1 0 0 1 .75 1z"/></svg><span>(781) 308-4549</span></div>
+        </div>
+      </div>
+      <div>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! We will be in touch.');">
+          <div>
+            <label for="first">First Name *</label>
+            <input id="first" name="first" type="text" required>
+          </div>
+          <div>
+            <label for="last">Last Name *</label>
+            <input id="last" name="last" type="text" required>
+          </div>
+          <div>
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div>
+            <label for="phone">Phone Number *</label>
+            <input id="phone" name="phone" type="tel" required>
+          </div>
+          <div class="full">
+            <label>What activity are you interested in? *</label>
+            <div class="checks">
+              <label><input type="checkbox" name="interest" value="childrens-classes"> Children's Classes</label>
+              <label><input type="checkbox" name="interest" value="junior-youth"> Junior Youth Groups</label>
+              <label><input type="checkbox" name="interest" value="youth-program"> Youth Program</label>
+              <label><input type="checkbox" name="interest" value="camps"> Camps</label>
+              <label><input type="checkbox" name="interest" value="family"> Activities for Families</label>
+            </div>
+          </div>
+          <div class="full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us a little about yourself or your question."></textarea>
+          </div>
+          <div class="full">
+            <button type="submit" class="btn primary">Send message →</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= FOOTER ============= -->
+<footer class="site">
+  <div class="footer-inner">
+    <div class="footer-col footer-brand">
+      <img src="assets/logo/strive-tagline-color.png" alt="STRIVE — Building Vibrant Communities">
+    </div>
+    <div class="footer-col">
+      <h4>Programs</h4>
+      <ul>
+        <li><a href="programs/childrens-classes.html">Children's Classes</a></li>
+        <li><a href="programs/junior-youth-groups.html">Junior Youth Groups</a></li>
+        <li><a href="programs/youth-program.html">Youth Program</a></li>
+        <li><a href="programs/family-programs.html">Family Programs</a></li>
+        <li><a href="camps.html">Camps</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Get Involved</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="camps.html">Camps</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 STRIVE. All rights reserved.</span>
+    <span>Chelsea, MA · EN / ES</span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.lang-toggle button').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+  // ===== Scroll reveal: auto-tag common elements, fade+slide them in =====
+  (function () {
+    function addClass(el, cls) { if (el && !el.classList.contains(cls)) el.classList.add(cls); }
+    function tagEach(sel, classes) {
+      document.querySelectorAll(sel).forEach(function (el) {
+        classes.forEach(function (c) { addClass(el, c); });
+      });
+    }
+
+    function tagReveals() {
+      // --- Outline watermarks ---
+      tagEach('.outline-text', ['reveal']);
+
+      // --- Hero splits ---
+      // Home / contact use .hero-v2
+      tagEach('.hero-v2-copy', ['reveal', 'reveal-left']);
+      tagEach('.hero-v2-visual', ['reveal', 'reveal-right']);
+      // Program + camp detail pages use .page-hero
+      tagEach('.page-hero-copy', ['reveal', 'reveal-left']);
+      tagEach('.ch-mosaic, .jy-mosaic, .fp-mosaic, .yp-mosaic, .int-mosaic, .camp-mosaic, .page-hero-visual', ['reveal', 'reveal-right']);
+      // Camps landing uses .banner
+      tagEach('.banner-inner', ['reveal']);
+
+      // --- Two-column body sections ---
+      tagEach('.two-col-grid > .lead', ['reveal', 'reveal-left']);
+      tagEach('.two-col-grid > .body', ['reveal', 'reveal-right']);
+
+      // --- Work / get-involved splits ---
+      tagEach('.work-grid > .photo-block', ['reveal', 'reveal-left']);
+      tagEach('.work-grid > .work-copy', ['reveal', 'reveal-right']);
+
+      // --- Video sections ---
+      document.querySelectorAll('.video-grid > *').forEach(function (el, i) {
+        addClass(el, 'reveal');
+        addClass(el, i % 2 === 0 ? 'reveal-left' : 'reveal-right');
+      });
+
+      // --- Quote bands ---
+      tagEach('.quote-inner', ['reveal', 'reveal-zoom']);
+      document.querySelectorAll('.quote-band').forEach(function (band) {
+        // If .quote-inner isn't used, animate direct children of .quote-band
+        if (!band.querySelector('.quote-inner')) {
+          Array.prototype.forEach.call(band.children, function (child) {
+            addClass(child, 'reveal');
+            addClass(child, 'reveal-zoom');
+          });
+        }
+      });
+
+      // --- Card grids — stagger ---
+      [
+        '.programs-grid', '.programs-head',
+        '.camp-cards', '.camps-grid', '.cards-grid', '.grid-cards',
+        '.feature-grid', '.pillars-grid', '.values-grid',
+        '.books-grid', '.book-grid', '.library-grid',
+        '.elements-tabs', '.tabs-grid',
+        '.path-grid', '.path-steps', '.steps'
+      ].forEach(function (sel) {
+        document.querySelectorAll(sel).forEach(function (el) {
+          addClass(el, 'reveal');
+          addClass(el, 'reveal-stagger');
+        });
+      });
+
+      // --- Section-level fallback: any top-level .wrap child that hasn't been tagged gets a gentle fade-up ---
+      document.querySelectorAll('section > .wrap > *, section > .page-hero-inner, section > .hero-v2-inner, section > .banner-inner').forEach(function (el) {
+        // Skip if already tagged, or is purely decorative
+        if (el.classList.contains('reveal')) return;
+        if (el.matches('.outline-text')) return; // already handled
+        addClass(el, 'reveal');
+      });
+    }
+
+    function observeReveals() {
+      var targets = document.querySelectorAll('.reveal');
+      if (!targets.length) return;
+
+      if (!('IntersectionObserver' in window)) {
+        targets.forEach(function (el) { el.classList.add('in-view'); });
+        return;
+      }
+
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { root: null, rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+      targets.forEach(function (el) { io.observe(el); });
+
+      // Reveal anything already in view on load (so the hero doesn't stay invisible)
+      requestAnimationFrame(function () {
+        targets.forEach(function (el) {
+          var r = el.getBoundingClientRect();
+          if (r.top < window.innerHeight * 0.95 && r.bottom > 0) {
+            el.classList.add('in-view');
+            io.unobserve(el);
+          }
+        });
+      });
+    }
+
+    function init() { tagReveals(); observeReveals(); }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+
+</script>
+</body>
+</html>

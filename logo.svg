@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120" role="img" aria-label="STRIVE youth education center">
+  <defs>
+    <style>
+      .word { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 900; letter-spacing: -2px; }
+      .tag  { font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; font-weight: 400; letter-spacing: 0.5px; }
+    </style>
+  </defs>
+  <!-- 8-ray sunburst above the i -->
+  <g transform="translate(150,18)" fill="#F5A623">
+    <polygon points="0,-18 3,-4 -3,-4"/>
+    <polygon points="0,-18 3,-4 -3,-4" transform="rotate(45)"/>
+    <polygon points="0,-18 3,-4 -3,-4" transform="rotate(90)"/>
+    <polygon points="0,-18 3,-4 -3,-4" transform="rotate(135)"/>
+    <polygon points="0,-18 3,-4 -3,-4" transform="rotate(180)"/>
+    <polygon points="0,-18 3,-4 -3,-4" transform="rotate(225)"/>
+    <polygon points="0,-18 3,-4 -3,-4" transform="rotate(270)"/>
+    <polygon points="0,-18 3,-4 -3,-4" transform="rotate(315)"/>
+    <circle r="5" fill="#F5A623"/>
+  </g>
+  <!-- strive wordmark -->
+  <text x="0" y="82" class="word" font-size="82" fill="#0AA1B9">strive</text>
+  <!-- divider -->
+  <rect x="232" y="28" width="4" height="62" fill="#F5A623"/>
+  <!-- tagline -->
+  <text x="246" y="48" class="tag" font-size="15" fill="#0D4D5C">Building</text>
+  <text x="246" y="68" class="tag" font-size="15" fill="#0D4D5C">Vibrant</text>
+  <text x="246" y="88" class="tag" font-size="15" fill="#0D4D5C">Communities</text>
+</svg>
