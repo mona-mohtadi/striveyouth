@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>STRIVE — Building Vibrant Communities</title>
+<meta name="description" content="STRIVE is a grassroots initiative in Chelsea offering empowerment programs for children, junior youth, youth, and families." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+</head>
+<body>
+
+<div class="edge-chevrons left" aria-hidden="true"></div>
+<div class="edge-chevrons right" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="header-inner">
+    <a href="index.html" class="brand"><img src="assets/logo/strive-mark-color.png" alt="STRIVE — Building Vibrant Communities"></a>
+    <button class="hamburger" aria-label="Toggle menu" onclick="document.querySelector('nav.primary').classList.toggle('open')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="primary" aria-label="Primary">
+      <div class="item"><a href="index.html" class="active">Home</a></div>
+      <div class="item"><a href="about.html">About Us</a></div>
+      <div class="item has-menu">
+        <button type="button">Our Programs</button>
+        <div class="dropdown">
+          <a href="programs/childrens-classes.html">Children's Classes</a>
+          <a href="programs/junior-youth-groups.html">Junior Youth Groups</a>
+          <a href="programs/youth-program.html">Youth Program</a>
+          <a href="programs/family-programs.html">Family Programs</a>
+          <a href="camps.html">Camps</a>
+        </div>
+      </div>
+      <div class="item has-menu">
+        <button type="button">Summer 2026</button>
+        <div class="dropdown">
+          <a href="camps/youth-internship-2026.html">Youth Internship 2026</a>
+          <a href="camps/junior-youth-day-camp-2026.html">Junior Youth Day Camp 2026</a>
+        </div>
+      </div>
+      <div class="item"><a href="contact.html">Contact</a></div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="active">EN</button>
+        <button type="button">ES</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ============= HERO (NEW – split editorial) ============= -->
+<section class="hero-v2">
+  <div class="hero-v2-inner">
+    <div class="hero-v2-copy reveal reveal-left">
+      <img class="hero-v2-crowd" src="assets/images/community-silhouette.png" alt="" aria-hidden="true">
+      <h1>Building <em>vibrant</em> communities, one neighborhood at a time.</h1>
+      <p class="lede">A grassroots movement of youth, parents, and neighbors in Chelsea and beyond — offering empowerment programs for children, junior youth, youth, and families.</p>
+      <div class="hero-v2-cta">
+        <a href="#programs" class="btn">Explore our programs</a>
+        <a href="about.html" class="btn secondary">About STRIVE</a>
+      </div>
+    </div>
+    <div class="hero-v2-visual reveal reveal-right">
+      <div class="hero-v2-photo has-img" style="background-image: url('assets/images/home-hero.jpg');" aria-hidden="true"></div>
+      <div class="hero-v2-photo-2 has-img" style="background-image: url('assets/images/home-thumb-2.jpg');" aria-hidden="true"></div>
+      <svg class="hero-v2-star" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 2 L36 26 L60 32 L36 38 L32 62 L28 38 L4 32 L28 26 Z" fill="#F5A623"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============= HERO (ORIGINAL – kept for fallback) =============
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-image has-img" style="background-image: url('assets/images/home-hero.jpg');" aria-hidden="true"></div>
+      <div class="hero-card">
+        <span class="eyebrow">Who we are</span>
+        <h1>Building Vibrant Communities</h1>
+        <a href="programs/childrens-classes.html" class="btn-link">Explore our programs</a>
+      </div>
+    </div>
+    <div class="hero-thumbs" aria-hidden="true">
+      <div class="thumb a has-img" style="background-image: url('assets/images/home-thumb-1.jpg');"></div>
+      <div class="thumb b has-img" style="background-image: url('assets/images/home-thumb-2.jpg');"></div>
+      <div class="thumb c has-img" style="background-image: url('assets/images/home-thumb-3.jpg');"></div>
+    </div>
+  </div>
+</section>
+============= END ORIGINAL HERO ============= -->
+
+<!-- ============= ABOUT ============= -->
+<section class="two-col" id="about">
+  <div class="wrap">
+    <div class="outline-text reveal">ABOUT</div>
+    <div class="two-col-grid">
+      <div class="lead reveal reveal-left">
+        <span class="eyebrow">Who we are</span>
+        <h2>All must surge, but the youth must soar.</h2>
+      </div>
+      <div class="body reveal reveal-right">
+        <p>Started in 2018 as a grassroots initiative, we are a group of youth, parents, friends and neighbors in Chelsea and surrounding communities who are interested in the material and spiritual advancement of our community.</p>
+        <p>We offer empowerment programs for youth, children, junior youth and families who are interested in their own development and the betterment of their communities. These programs are part of a global training program and movement of communities, with over 2 million participants worldwide taking ownership of their own development.</p>
+        <a href="about.html" class="btn">Learn more about us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= QUOTE ============= -->
+<section class="quote-band">
+  <div class="quote-inner reveal reveal-zoom">
+    <span class="bigquote" aria-hidden="true">“</span>
+    <p class="q">Ye are the fruits of one tree, and the leaves of one branch. Deal ye one with another with the utmost love and harmony, with friendliness and fellowship.</p>
+    <div class="attr">— Bahá'í Writings</div>
+  </div>
+</section>
+
+<!-- ============= PROGRAMS ============= -->
+<section class="programs" id="programs">
+  <div class="wrap">
+    <div class="outline-text reveal">PROGRAMS</div>
+    <div class="programs-head reveal">
+      <div>
+        <span class="eyebrow">What we offer</span>
+        <h2>Explore Our Programs</h2>
+      </div>
+    </div>
+    <div class="programs-grid reveal reveal-stagger">
+      <a class="program-card one" href="programs/childrens-classes.html">
+        <div class="ages">Ages 5–10</div>
+        <h3>Children's Classes</h3>
+        <p>Spiritual education and virtues-based learning for children — through prayer, song, stories, art, and games.</p>
+        <span class="more">Learn more</span>
+      </a>
+      <a class="program-card two" href="programs/junior-youth-groups.html">
+        <div class="ages">Ages 11–15</div>
+        <h3>Junior Youth Groups</h3>
+        <p>Empowering young adolescents to recognize their powers and become protagonists of positive change.</p>
+        <span class="more">Learn more</span>
+      </a>
+      <a class="program-card three" href="programs/youth-program.html">
+        <div class="ages">Ages 15+</div>
+        <h3>Youth Program</h3>
+        <p>A space for youth to study, serve, and walk together on a path of service to their communities.</p>
+        <span class="more">Learn more</span>
+      </a>
+      <a class="program-card four" href="programs/family-programs.html">
+        <div class="ages">All ages</div>
+        <h3>Family Programs</h3>
+        <p>Devotionals, gatherings, and conversations that bring families together around shared values.</p>
+        <span class="more">Learn more</span>
+      </a>
+      <a class="program-card five" href="camps.html">
+        <div class="ages">Year-round</div>
+        <h3>Camps</h3>
+        <p>Summer programs, internships, and day camps for youth and families — learning, service, and joy.</p>
+        <span class="more">Learn more</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============= VIDEO ============= -->
+<section class="video" id="video">
+  <div class="wrap">
+    <div class="outline-text reveal">STORY</div>
+    <div class="video-grid">
+      <div class="reveal reveal-left">
+        <div class="video-frame video-embed">
+          <iframe title="STRIVE in action" src="https://player.vimeo.com/video/129581880" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="video-caption reveal reveal-right">
+        <span class="eyebrow">Our Story</span>
+        <h3>See STRIVE in action</h3>
+        <p>A short film showing how children and teens in the program — many of whom lived in the same neighborhood but had never met — came together, formed bonds of friendship, and studied spiritual concepts such as the importance of service to one's family and society.</p>
+        <div class="video-secondary has-img" style="background-image: url('assets/images/youth-program-3.jpg');" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= JOINING ============= -->
+<section class="work-section" id="get-involved">
+  <div class="wrap">
+    <div class="outline-text reveal">GET INVOLVED</div>
+    <div class="work-grid">
+      <div class="photo-block left-offset reveal reveal-left">
+        <div class="accent gold"></div>
+        <div class="photo has-img" style="background-image: url('assets/images/contact.jpg');" aria-hidden="true"></div>
+      </div>
+      <div class="work-copy reveal reveal-right">
+        <span class="eyebrow">Joining</span>
+        <h2>How do I get involved with STRIVE?</h2>
+        <p>All of our activities are open to everyone — regardless of background, belief, or experience. Whether you'd like to find a class in your neighborhood, become a teacher, animator, or tutor, or simply learn more about what we do, we'd love to hear from you.</p>
+        <p>Contact us to find a children's class, a junior youth group, a study circle, or a family program near you — or to register for an upcoming camp.</p>
+        <a href="contact.html" class="btn primary">Contact us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= FOOTER ============= -->
+<footer class="site">
+  <div class="footer-inner">
+    <div class="footer-col footer-brand">
+      <img src="assets/logo/strive-tagline-color.png" alt="STRIVE — Building Vibrant Communities">
+      <div class="contact-line" style="margin-top:8px;">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-7-7.58-7-12a7 7 0 1 1 14 0c0 4.42-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span>Chelsea, MA</span>
+      </div>
+      <div class="contact-line">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 4l8 7 8-7"/></svg>
+        <span>info@striveyouth.us</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Programs</h4>
+      <ul>
+        <li><a href="programs/childrens-classes.html">Children's Classes</a></li>
+        <li><a href="programs/junior-youth-groups.html">Junior Youth Groups</a></li>
+        <li><a href="programs/youth-program.html">Youth Program</a></li>
+        <li><a href="programs/family-programs.html">Family Programs</a></li>
+        <li><a href="camps.html">Camps</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Get Involved</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="camps.html">Camps</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 STRIVE. All rights reserved.</span>
+    <span>Chelsea, MA · EN / ES</span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.lang-toggle button').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+  // ===== Scroll reveal: auto-tag common elements, fade+slide them in =====
+  (function () {
+    function addClass(el, cls) { if (el && !el.classList.contains(cls)) el.classList.add(cls); }
+    function tagEach(sel, classes) {
+      document.querySelectorAll(sel).forEach(function (el) {
+        classes.forEach(function (c) { addClass(el, c); });
+      });
+    }
+
+    function tagReveals() {
+      // --- Outline watermarks ---
+      tagEach('.outline-text', ['reveal']);
+
+      // --- Hero splits ---
+      // Home / contact use .hero-v2
+      tagEach('.hero-v2-copy', ['reveal', 'reveal-left']);
+      tagEach('.hero-v2-visual', ['reveal', 'reveal-right']);
+      // Program + camp detail pages use .page-hero
+      tagEach('.page-hero-copy', ['reveal', 'reveal-left']);
+      tagEach('.ch-mosaic, .jy-mosaic, .fp-mosaic, .yp-mosaic, .int-mosaic, .camp-mosaic, .page-hero-visual', ['reveal', 'reveal-right']);
+      // Camps landing uses .banner
+      tagEach('.banner-inner', ['reveal']);
+
+      // --- Two-column body sections ---
+      tagEach('.two-col-grid > .lead', ['reveal', 'reveal-left']);
+      tagEach('.two-col-grid > .body', ['reveal', 'reveal-right']);
+
+      // --- Work / get-involved splits ---
+      tagEach('.work-grid > .photo-block', ['reveal', 'reveal-left']);
+      tagEach('.work-grid > .work-copy', ['reveal', 'reveal-right']);
+
+      // --- Video sections ---
+      document.querySelectorAll('.video-grid > *').forEach(function (el, i) {
+        addClass(el, 'reveal');
+        addClass(el, i % 2 === 0 ? 'reveal-left' : 'reveal-right');
+      });
+
+      // --- Quote bands ---
+      tagEach('.quote-inner', ['reveal', 'reveal-zoom']);
+      document.querySelectorAll('.quote-band').forEach(function (band) {
+        // If .quote-inner isn't used, animate direct children of .quote-band
+        if (!band.querySelector('.quote-inner')) {
+          Array.prototype.forEach.call(band.children, function (child) {
+            addClass(child, 'reveal');
+            addClass(child, 'reveal-zoom');
+          });
+        }
+      });
+
+      // --- Card grids — stagger ---
+      [
+        '.programs-grid', '.programs-head',
+        '.camp-cards', '.camps-grid', '.cards-grid', '.grid-cards',
+        '.feature-grid', '.pillars-grid', '.values-grid',
+        '.books-grid', '.book-grid', '.library-grid',
+        '.elements-tabs', '.tabs-grid',
+        '.path-grid', '.path-steps', '.steps'
+      ].forEach(function (sel) {
+        document.querySelectorAll(sel).forEach(function (el) {
+          addClass(el, 'reveal');
+          addClass(el, 'reveal-stagger');
+        });
+      });
+
+      // --- Section-level fallback: any top-level .wrap child that hasn't been tagged gets a gentle fade-up ---
+      document.querySelectorAll('section > .wrap > *, section > .page-hero-inner, section > .hero-v2-inner, section > .banner-inner').forEach(function (el) {
+        // Skip if already tagged, or is purely decorative
+        if (el.classList.contains('reveal')) return;
+        if (el.matches('.outline-text')) return; // already handled
+        addClass(el, 'reveal');
+      });
+    }
+
+    function observeReveals() {
+      var targets = document.querySelectorAll('.reveal');
+      if (!targets.length) return;
+
+      if (!('IntersectionObserver' in window)) {
+        targets.forEach(function (el) { el.classList.add('in-view'); });
+        return;
+      }
+
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { root: null, rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+      targets.forEach(function (el) { io.observe(el); });
+
+      // Reveal anything already in view on load (so the hero doesn't stay invisible)
+      requestAnimationFrame(function () {
+        targets.forEach(function (el) {
+          var r = el.getBoundingClientRect();
+          if (r.top < window.innerHeight * 0.95 && r.bottom > 0) {
+            el.classList.add('in-view');
+            io.unobserve(el);
+          }
+        });
+      });
+    }
+
+    function init() { tagReveals(); observeReveals(); }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+
+</script>
+</body>
+</html>
